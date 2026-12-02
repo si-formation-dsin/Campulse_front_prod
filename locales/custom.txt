@@ -14,9 +14,9 @@ project.form-help=Si vous rencontrez des difficultés pour remplir ce formulaire
 project.moral-review-hint=Bilan global du projet. Décrivez ce que vous avez réalisé, et spécifiez les éventuelles différences avec votre projet (Résultats obtenus, nombre de participants, partenariats développés…)
 project.description-hint=Déroulement du projet (Activités réalisées, fréquentation, modifications par rapport au programme initial et leurs justifications…)
 project.target-audience=Indiquez tous les organisateurs de votre projet et pour chacun son université d’appartenance s’ils sont étudiants ?
-project.target-students-amount=Nombre d’étudiantes et étudiants de l’université visés par votre projet
+project.target-students-amount=Montant total des dépenses liées à la prévention et à la sécurité
 project.target-all-amount=Montant total des dépenses
-project.ticket-price=Montant total des dépenses liées à la prévention et la sécurité
+project.ticket-price=Nombre d’étudiantes et d’étudiants de l’université visés par le projet
 project.student-ticket-price=Montant total des recettes
 project.individual-cost=Montant total des financements sollicités auprès d'autres financeurs (exemple : partenaires, CROUS, Ville de Paris …)
 project.amounts-asked=Montant demandé auprès de la Commission Projet Associatif
@@ -30,4 +30,18 @@ project.impact-students=Précisez les réussites de votre projet, les difficult�
 project.difficulties=Dépenses réalisées. Précisez le montant total dépensé dans les postes de dépenses autorisés pour la subvention.
 project.improvements=Quelles sont les perspectives de votre projet ? (Axes d'amélioration, reconduction de voir projet, suivi des bénéficiaires de votre projet, continuité des partenariats, réflexion sur les coûts, sur l’impact écologique…)
 project.required-documents-list=Avant de débuter la procédure, voici la liste des documents qui vous seront demandés à la fin de votre dépôt (certains modèles sont téléchargeables) :
+forms.required-project-amount-students-audience=Champ obligatoire.
+forms.required-project-amount-audience=Champ obligatoire.
+forms.required-project-amount-all-audience-not-null=Le montant total des dépenses doit être supérieur à 0.
+forms.correct-amount-audience=Les dépenses de prévention et de sécurité ne peuvent pas dépasser les dépenses totales.
+project.moral-review=Bilan global du projet : réalisations, résultats obtenus, nombre de participants, partenariats et écarts éventuels avec le projet initial.
+project.impact-students=Réussites et difficultés : objectifs atteints, difficultés rencontrées et impact sur la vie étudiante et de campus.
+project.description=Déroulement du projet : activités réalisées, fréquentation et éventuelles modifications du programme initial avec leurs justifications.
+project.difficulties=Dépenses réalisées : montant total dépensé et répartition des dépenses dans les postes autorisés par la subvention.
+project.improvements=Perspectives du projet : axes d'amélioration, reconduction, suivi des bénéficiaires, continuité des partenariats…
+project.moral-review-hint=
+project.description-hint=
+
+
+
 
